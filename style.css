@@ -1,0 +1,157 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f3f2ed;
+    color: #252923;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background-color: #fffefa;
+    border: 1px solid #e8e7df;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(40, 45, 35, 0.06);
+}
+
+h2 {
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+    color: #292e28;
+}
+
+form {
+    margin-top: 28px;
+}
+
+form p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #777b73;
+    margin-bottom: 9px;
+}
+
+form input {
+    width: 100%;
+    height: 52px;
+    padding: 0 15px;
+    border: 1px solid #dedfd6;
+    border-radius: 9px;
+    background: #fafaf7;
+    color: #292e28;
+    font-size: 17px;
+    font-family: inherit;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #82977a;
+}
+
+.dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.select-container {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px;
+    width: 125px;
+    border: 1px solid #dedfd6;
+    border-radius: 9px;
+    background: #fafaf7;
+}
+
+.select-container img {
+    width: 27px;
+    max-width: 27px;
+}
+
+.select-container select {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #292e28;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.select-container select option {
+    color: #292e28;
+    background: white;
+}
+
+.container i {
+    margin-top: 24px;
+    font-size: 19px;
+    color: #82977a;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.container i:hover {
+    color: #526a4b;
+}
+
+.msg {
+    margin: 28px 0;
+    padding: 15px;
+    background: #f1f4ed;
+    border-radius: 9px;
+    color: #53694c;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+
+form button {
+    width: 100%;
+    height: 51px;
+    border: none;
+    border-radius: 9px;
+    background: #71866a;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+form button:hover {
+    background: #596f52;
+}
+
+@media (max-width: 450px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
